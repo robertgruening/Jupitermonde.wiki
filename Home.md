@@ -2,10 +2,17 @@ Die Anwendung "**Jupitermonde**" ist dazu gedacht, Datenblätter unterschiedlich
 
 Beispiel:
 Der Anwender legt ein Formular mit der Bezeichnung "Buch" an und ordner diesem die Felder "Titel", "Autoren" und "Seiten" zu. "Titel" und "Autoren" sollen bei Auflistungen angezeigt werden, "Seiten" dagegen nicht. Während "Titel" und "Seiten" Einzelwertfelder sind, ist "Autoren" ein Feld, das mehrere Einträge enthalten kann. Es folgen Beispieldatensätze, die anhand des Formulars erzeugt worden sein können:
-Titel: "Faust I"
-Autoren: "J. W. v. Goethe"
-Seiten: "123"
 
-Titel: "Grimms Märchen"
-Autoren: "J. Grimm", "W. Grimm"
-Seiten: "12345"
+Erstes Buch:
+
+* Titel: "Faust I"
+* Autoren: "J. W. v. Goethe"
+* Seiten: "123"
+
+
+
+Zweites Buch:
+
+* Titel: "Grimms Märchen"
+* Autoren: "J. Grimm", "W. Grimm"
+* Seiten: "12345"
